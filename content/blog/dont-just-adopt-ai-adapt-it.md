@@ -36,7 +36,7 @@ Meanwhile, the small businesses and founders who haven't figured out how to use 
 
 This is the squeeze. And it doesn't get better by hoping AI is a fad. It gets worse, fast, while you wait.
 
-![A person at a desk late at night with the computer and task lamp still on.](/director/assets/seen.webp "A good first question for a founder is which task kept you at this desk past dinner.")
+![A person at a desk late at night with the computer and task lamp still on.](/assets/seen.webp "A good first question for a founder is which task kept you at this desk past dinner.")
 
 ## Three responses to the squeeze (only one wins)
 

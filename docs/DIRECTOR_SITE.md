@@ -1,11 +1,17 @@
-# Director site within the Lovable project
+# The public personal website
 
-`public/director/` contains the film-led Rovonn Russell site and LinkedIn introduction. It came from the separate private prototype and now lives in this repository. The main Lovable app keeps its bookings, blog, existing offers and other routes. Its homepage and navigation link into the director section.
+The new film and Atlas website is the primary site at the root of this repository. Lovable serves its Vite build. The former React homepage, navigation and offer pages have been removed. Git history retains them for recovery. Supabase functions are retained as backend source, but the public site does not call the former booking, diagnostic or download interfaces.
 
-The director pages currently have `noindex` metadata while their copy, portrait and film publicity rights are reviewed. The video introduction is at `/director/connect/`. Once approved for public promotion, remove the noindex metadata, verify the canonical domain and link that page from LinkedIn.
+The homepage is `index.html`. The remaining static pages, CSS, browser scripts and assets are in `public/`. All internal links use root URLs. Old `/director/` pages redirect to their corresponding new URLs. The old offer routes redirect to consulting, contact, work or the blog.
 
-The director pages use static HTML, CSS and JavaScript in `public/director/`. The small local film excerpts are muted and loop only when playback is available. No external generation call is made by those pages. The consulting contact page opens an email draft. It does not submit a form or create a booking.
+Run `npm run dev` or `npm run build`. The build generates the blog pages from published Markdown in `content/blog/`, then RSS and the Vite output. Blog pages use the same shell as the homepage. They have captions, lazy loaded stills, related articles, FAQs and article metadata. The sitemap is generated with the pages.
 
-The separate `rovonnpersonalbrand` repository holds the original prototype source. Changes to this Lovable repository do not sync back to that prototype.
+The Technology page begins with the 276-reference public Atlas catalogue. The browser filters the catalogue and loads permitted Vimeo players. Hover previews are disabled for reduced motion, touch and data saving. Publisher pages remain available for source-only references and playback failures. No generation service or paid analysis is called.
 
-Three new film and Atlas essays are in `content/blog/` and use the existing React blog, category navigation and RSS feed. The blog currently has one earlier published ADAPT article, so four posts appear in total. The React content system is sufficient for this stage. A framework migration is unnecessary for publishing these articles and would require a separate plan for the existing bookings and Supabase flows.
+The Rehearsal Room uses silent, existing studio excerpts from Hush, Seen Eyewear and Good Pocket. Its performance notes distinguish human performances from the stylized animal character. The controls select a study, replay, halve playback speed and pause at a frame cue. A study illustrates directing decisions. It does not establish a tested model recommendation or grant rights to third-party films.
+
+The consulting contact page prepares an email to info@rovonnrussell.com. The visitor sends it from their email application. Film projects continue through Unbound Studios. This migration does not enable a backend form or automatic booking.
+
+The prior `rovonnpersonalbrand` prototype is a separate repository. This Lovable-connected repository is the public source of truth.
+
+The public release removes the former noindex flags from the approved website pages. The publisher reference gallery remains distinct from studio portfolio credits.

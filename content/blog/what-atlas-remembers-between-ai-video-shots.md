@@ -8,7 +8,7 @@ tags: ["atlas", "ai-video", "creative-direction", "continuity"]
 excerpt: "A strong AI-generated frame is a start. A commercial needs its product, character and intention to survive the cut. This is what I’m building Atlas to remember."
 seoTitle: "What Atlas Remembers Between AI Video Shots | Rovonn Russell"
 metaDescription: "How sequence planning, reference responsibilities and take review support a more coherent AI commercial."
-heroImage: "/director/assets/hush.webp"
+heroImage: "/assets/hush.webp"
 heroImageAlt: "Two coworkers hide in a room in the Hush commercial."
 faq:
   - question: "Does Atlas generate videos for visitors?"
@@ -41,11 +41,11 @@ This changes the prompt. Instead of asking for five isolated beautiful images, I
 
 An approved character sheet may tell us who the person is, how the hair sits and what the wardrobe looks like. It may also contain a background or a temporary garment arrangement that should not appear in the finished scene.
 
-![A close profile of the raptor showing its eye, teeth and crest.](/director/assets/raptor.webp "The raptor profile gives us the shape of the jaw and the eye. The hallway shot sets its scale.")
+![A close profile of the raptor showing its eye, teeth and crest.](/assets/raptor.webp "The raptor profile gives us the shape of the jaw and the eye. The hallway shot sets its scale.")
 
 If every reference is treated as a general instruction, conflicts become invisible. Atlas lets the team say what an image controls, what to ignore and which shots use it. That makes the direction easier to review before spending on another take.
 
-The public [Atlas technology page](/director/technology/) shows a small version of this thinking through real studio excerpts. The full production decisions stay with the team making the film.
+The public [Atlas technology page](/technology/) shows a small version of this thinking through real studio excerpts. The full production decisions stay with the team making the film.
 
 ## A take can be partly useful
 
@@ -71,7 +71,7 @@ That boundary is part of the workflow. A publisher's commercial can teach us abo
 
 This matters when a brief moves between people. A marketing lead might say a reference feels “confident.” A director needs to know whether that means the camera height, the walk, the timing of the reveal or the grade. Atlas can store the observable choice. We can still disagree about its emotional meaning, but at least we can point to the same evidence.
 
-A short example lives in the [Hush film breakdown](/director/work/hush/). The important decision is the pause between the bite and the reveal. The research question is how long to leave the audience with the actor before showing the raptor. That is more actionable than telling a model to “make it cinematic.”
+A short example lives in the [Hush film breakdown](/work/hush/). The important decision is the pause between the bite and the reveal. The research question is how long to leave the audience with the actor before showing the raptor. That is more actionable than telling a model to “make it cinematic.”
 
 ![The raptor fills a narrow fluorescent hallway beside a closed door.](/blog/stills/hallway.webp "The wide shot finally answers the question raised by the pause. Now we can see how close the danger is.")
 

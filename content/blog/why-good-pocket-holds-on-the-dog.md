@@ -8,7 +8,7 @@ tags: ["creative-direction", "commercials", "editing", "ai-video"]
 excerpt: "A dog walks into a chair and sits. The decision that makes Good Pocket work is how long we let that simple action play."
 seoTitle: "Why Good Pocket Holds on the Dog | Rovonn Russell"
 metaDescription: "A close look at the camera, wardrobe and editing choices behind the Good Pocket commercial."
-heroImage: "/director/assets/good-pocket.webp"
+heroImage: "/assets/good-pocket.webp"
 heroImageAlt: "A greyhound in a cream sweater sits upright in a mustard chair against blue windows."
 faq:
   - question: "Why keep the walk before the dog sits?"
@@ -32,12 +32,12 @@ The shot I return to begins with an empty mustard chair against blue windows. Th
 
 If I started with the dog already sitting, the image would land the joke immediately. We would get the deadpan portrait, but we would lose a useful look at the clothing. In profile, you can see the knit from collar to tail. As the dog crosses, the warm chair becomes more prominent. Then the animal climbs into it and the shot turns into a formal portrait.
 
-![The greyhound walks in profile toward the chair in a cream sweater.](/director/assets/pocket.webp "On the walk, the full length of the knit is visible.")
-![The greyhound turns on the chair cushion with its front legs planted.](/director/assets/turn.webp "On the turn, watch the cuffs as the front paws take the weight.")
+![The greyhound walks in profile toward the chair in a cream sweater.](/assets/pocket.webp "On the walk, the full length of the knit is visible.")
+![The greyhound turns on the chair cushion with its front legs planted.](/assets/turn.webp "On the turn, watch the cuffs as the front paws take the weight.")
 
 That is the sequence in one camera position. The frame changes because the subject changes it. The empty chair, the profile walk and the seated hold each deliver a different piece of information.
 
-You can [watch the Good Pocket excerpt and see the reference sheets](/director/work/good-pocket/). I would pay attention to the turn. The front paws take the weight, the sleeves remain visible and the collar keeps its shape. If any of those details suddenly change, the sweater stops feeling like the same object.
+You can [watch the Good Pocket excerpt and see the reference sheets](/work/good-pocket/). I would pay attention to the turn. The front paws take the weight, the sleeves remain visible and the collar keeps its shape. If any of those details suddenly change, the sweater stops feeling like the same object.
 
 ## The joke needs time to arrive
 
@@ -45,7 +45,7 @@ Comedy can be damaged by a cut that is technically tidy. Cut on the instant the 
 
 I would test the edit at the speed people will actually watch it. Then I would inspect the turn frame by frame. Those are different reviews. At normal speed I ask whether the joke lands. At slow speed I check the paws, collar, chair contact and continuity. A frame can pass one review and fail the other.
 
-![Front and side portraits of the greyhound wearing the high collar.](/director/assets/dog.webp "I use these angles to check the collar height and the shape of the face as the dog turns.")
+![Front and side portraits of the greyhound wearing the high collar.](/assets/dog.webp "I use these angles to check the collar height and the shape of the face as the dog turns.")
 
 The sound could support that timing without calling attention to itself. A small shift of fabric and a quiet room tone may do more than a loud comedy cue. That is an editing choice to audition, not a claim about what every version of this film needs.
 
@@ -53,13 +53,13 @@ The sound could support that timing without calling attention to itself. A small
 
 Before asking for a more dynamic camera, decide what the shot must make memorable. If the product is the sweater, let the audience see it clearly before asking them to enjoy the character. If the character is the point, the walk can shorten and the seated hold can grow.
 
-Those are different briefs. The camera and cut should follow the one you choose. [Inside Atlas](/director/technology/), I use that distinction to carry the creative intention into the reference, shot plan and take review.
+Those are different briefs. The camera and cut should follow the one you choose. [Inside Atlas](/technology/), I use that distinction to carry the creative intention into the reference, shot plan and take review.
 
 ## Planning the same idea for another placement
 
 If this film has to work in a vertical feed, I would revisit the composition before exporting. The wide frame lets the blue windows hold the chair and gives the dog room to enter from the side. A narrow frame may lose the empty-chair setup or crop the sweater during the walk. I would first decide which information can move to another shot. A brief profile insert could show the garment, followed by a portrait that lets the chair and face fill the vertical frame.
 
-![Two views of the mustard chair against the blue windows.](/director/assets/set.webp "The front view leaves room for an entrance. The angle on the right gives the chair more of the frame.")
+![Two views of the mustard chair against the blue windows.](/assets/set.webp "The front view leaves room for an entrance. The angle on the right gives the chair more of the frame.")
 
 That would be a new edit with the same intention. I would check it with the sound off, because many people first encounter an ad that way. Can they still tell what is being sold? Does the dog still read as a character? Is there room for a brand mark or caption without covering the sleeves? If the answer is no, adding animation on top will only make the frame busier.
 

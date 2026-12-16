@@ -58,7 +58,7 @@ const main = () => {
 
   const items = posts
     .map((p) => {
-      const url = `${SITE_URL}/blog/${p.slug}`;
+      const url = `${SITE_URL}/blog/${p.slug}/`;
       const pubDate = new Date(p.date).toUTCString();
       const desc = p.excerpt || p.metaDescription || "";
       return `    <item>
@@ -78,7 +78,7 @@ const main = () => {
     <title>Rovonn Russell - Blog</title>
     <link>${SITE_URL}/blog</link>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Writing for founders, businesses, and impact-led leaders on storytelling, practical AI, and the ADAPT framework.</description>
+    <description>Commercial direction, Atlas, AI video production and creative systems.</description>
     <language>en-us</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
 ${items}

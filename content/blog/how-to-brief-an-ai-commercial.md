@@ -8,7 +8,7 @@ tags: ["marketing", "briefing", "commercials", "ai-video"]
 excerpt: "The most useful AI video brief starts with a commercial decision: what should viewers remember, and what action in the film will make them feel it?"
 seoTitle: "How to Brief an AI Commercial | Rovonn Russell"
 metaDescription: "A practical brief structure for marketers planning an AI commercial, from audience and product truth to sequence and delivery formats."
-heroImage: "/director/assets/arrival.webp"
+heroImage: "/assets/arrival.webp"
 heroImageAlt: "A woman stands beside a white car outside a glass office building in Seen Eyewear."
 faq:
   - question: "What should I send an AI video studio first?"
@@ -42,12 +42,12 @@ The brief also needs product truth. Which shape, label, colour or feature must m
 
 For a short commercial, I might map an opening that earns attention, a middle that demonstrates the product and an ending that lets the benefit register. That is a starting structure, not a fixed number of shots.
 
-![A white heel touches the pavement as a woman leaves the car.](/director/assets/step.webp "Seen Eyewear opens this movement at ground level. The step sets the pace.")
-![The same woman walks toward a glass tower in warm sunlight.](/director/assets/stride.webp "Pull back and the stride takes over. The building gives her a destination.")
+![A white heel touches the pavement as a woman leaves the car.](/assets/step.webp "Seen Eyewear opens this movement at ground level. The step sets the pace.")
+![The same woman walks toward a glass tower in warm sunlight.](/assets/stride.webp "Pull back and the stride takes over. The building gives her a destination.")
 
 For each shot, I want to know where it starts, what changes and what the next shot inherits. If a character picks up a product, the next angle must respect the hand, orientation and position unless we deliberately show a change. The same principle applies to wardrobe, eyelines and light.
 
-You can [explore the production decisions behind three films](/director/work/). Watch the point where the scene changes. That cut is often where the brief becomes visible.
+You can [explore the production decisions behind three films](/work/). Watch the point where the scene changes. That cut is often where the brief becomes visible.
 
 ## Name the placements early
 
@@ -63,7 +63,7 @@ Once the sequence is clear, the production team can check which model supports t
 
 That test may lead to a prompt revision, a different reference, a cut or a practical edit. The goal is the approved commercial, not a particular method.
 
-If you are shaping a brief now, [see how I use Atlas to plan and review a sequence](/director/technology/). Bring the audience, product details and required placements. We can decide the rest together.
+If you are shaping a brief now, [see how I use Atlas to plan and review a sequence](/technology/). Bring the audience, product details and required placements. We can decide the rest together.
 
 ## What I would bring to the first review
 
