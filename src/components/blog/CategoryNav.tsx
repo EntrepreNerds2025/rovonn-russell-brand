@@ -22,7 +22,7 @@ export const CategoryNav = ({ activeCategory }: CategoryNavProps) => {
       >
         All Posts
       </Link>
-      {ALL_CATEGORIES.map((cat) => {
+      {ALL_CATEGORIES.filter((cat) => counts[cat] || categorySlug(cat) === activeCategory).map((cat) => {
         const slug = categorySlug(cat);
         const isActive = activeCategory === slug;
         return (

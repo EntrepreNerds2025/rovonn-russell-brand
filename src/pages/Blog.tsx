@@ -11,12 +11,11 @@ import CategoryNav from "@/components/blog/CategoryNav";
 const HeroSection = () => (
   <section className="section-padding pt-32 md:pt-40 pb-12 md:pb-16">
     <div className="max-w-5xl mx-auto">
-      <p className="text-xs font-semibold tracking-[0.3em] uppercase text-accent-deep mb-6">
+      <p className="text-xs font-semibold tracking-[0.3em] uppercase text-accent-deep mb-4">
         The Blog
       </p>
-      <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold leading-[1.0] mb-8">
-        Notes from the work of{" "}
-        <span className="italic text-accent-highlight">storytelling and systems.</span>
+      <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold leading-[1.0] mb-5">
+        Notes from <span className="italic text-accent-highlight">the studio.</span>
       </h1>
       <p className="text-lg md:text-2xl text-muted-foreground max-w-3xl leading-relaxed font-serif italic">
         Writing on commercial direction, AI video production, storytelling and the systems behind creative work.
@@ -56,7 +55,7 @@ const Blog = () => {
   return (
     <main>
       <HeroSection />
-      <section className="section-padding pb-20">
+      <section className="section-padding pt-0 md:pt-0 pb-20">
         <div className="max-w-5xl mx-auto">
           <CategoryNav />
           {posts.length === 0 ? (

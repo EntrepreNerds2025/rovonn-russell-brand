@@ -89,7 +89,7 @@ function buildPost(slug: string, raw: string): BlogPost | null {
     console.warn(`Blog post '${slug}' is missing required frontmatter fields`);
     return null;
   }
-  const stats = readingTime(body);
+  const stats = readingTime(body.replace(/!\[[^\]]*\]\(\S+(?: "([^"]*)")?\)/g, "$1"));
   return {
     title: data.title as string,
     slug: data.slug as string,
@@ -176,5 +176,5 @@ export function categoryFromSlug(slug: string): BlogCategory | undefined {
 
 export function formatPostDate(date: string): string {
   const d = new Date(date);
-  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 }

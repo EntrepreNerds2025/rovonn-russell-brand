@@ -18,7 +18,19 @@ export const PostCard = ({ post, variant = "default" }: PostCardProps) => {
           : "group border border-border rounded-md bg-card p-5 md:p-6 hover:border-accent transition-colors"
       }
     >
-      <div className="flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground mb-4">
+      {post.heroImage && (
+        <Link to={`/blog/${post.slug}`} aria-label={post.title} tabIndex={-1}
+          className="block overflow-hidden rounded-md mb-5">
+          <img
+            src={post.heroImage}
+            alt={post.heroImageAlt || post.title}
+            loading={isFeature ? "eager" : "lazy"}
+            decoding="async"
+            className="w-full aspect-video object-cover motion-safe:transition-transform motion-safe:duration-500 group-hover:scale-[1.025]"
+          />
+        </Link>
+      )}
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs uppercase tracking-wider text-muted-foreground mb-4">
         <Link
           to={`/blog/category/${categorySlug(post.category)}`}
           className="font-semibold text-accent-deep hover:underline"

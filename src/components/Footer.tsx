@@ -3,14 +3,14 @@ import { Linkedin, Instagram, Mail, ArrowUpRight } from "lucide-react";
 
 const IMPACT_LOOP_URL = import.meta.env.VITE_IMPACT_LOOP_URL || "https://impactloop.ca";
 const LINKEDIN_URL = import.meta.env.VITE_LINKEDIN_URL || "https://www.linkedin.com/in/rovonnrussell";
-const INSTAGRAM_URL = import.meta.env.VITE_INSTAGRAM_URL || "https://instagram.com";
+const INSTAGRAM_URL = import.meta.env.VITE_INSTAGRAM_URL || "https://www.instagram.com/rovonnrussell/";
 
 const Footer = () => (
   <footer className="bg-foreground text-background px-6 md:px-12 lg:px-20 py-16 md:py-20">
     <div className="max-w-7xl mx-auto">
-      <div className="grid md:grid-cols-12 gap-10 md:gap-14 mb-14">
+      <div className="grid md:grid-cols-2 xl:grid-cols-12 gap-10 mb-14">
         {/* Brand */}
-        <div className="md:col-span-5">
+        <div className="xl:col-span-4">
           <Link to="/" className="font-serif text-2xl font-bold tracking-tight inline-block mb-4">
             Rovonn <span className="italic text-accent">Russell</span>
           </Link>
@@ -28,7 +28,7 @@ const Footer = () => (
         </div>
 
         {/* Navigate */}
-        <div className="md:col-span-3">
+        <div className="xl:col-span-3">
           <h4 className="text-xs font-semibold tracking-[0.22em] uppercase mb-5 opacity-60">Navigate</h4>
           <div className="space-y-2.5">
             <Link to="/start-here" className="block text-sm opacity-75 hover:opacity-100 transition-opacity">Start Here</Link>
@@ -42,7 +42,7 @@ const Footer = () => (
         </div>
 
         {/* Frameworks + Resources */}
-        <div className="md:col-span-2">
+        <div className="xl:col-span-2">
           <h4 className="text-xs font-semibold tracking-[0.22em] uppercase mb-5 opacity-60">Featured</h4>
           <div className="space-y-2.5">
             <Link to="/adapt" className="block text-sm opacity-75 hover:opacity-100 transition-opacity">The ADAPT Framework</Link>
@@ -52,7 +52,7 @@ const Footer = () => (
         </div>
 
         {/* Connect / Socials */}
-        <div className="md:col-span-2">
+        <div className="xl:col-span-3">
           <h4 className="text-xs font-semibold tracking-[0.22em] uppercase mb-5 opacity-60">Connect</h4>
           <div className="flex gap-3 mb-5">
             <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
@@ -64,11 +64,14 @@ const Footer = () => (
               <Instagram size={16} />
             </a>
           </div>
+          <a href="/director/connect/" className="flex items-center gap-2 text-sm mb-3 hover:text-accent">
+            All profiles <ArrowUpRight size={14} />
+          </a>
           <a
-            href="mailto:hello@rovonnrussell.com"
+            href="mailto:info@rovonnrussell.com"
             className="inline-flex items-center gap-2 text-sm opacity-75 hover:opacity-100 transition-opacity"
           >
-            <Mail size={14} /> hello@rovonnrussell.com
+            <Mail size={14} /> info@rovonnrussell.com
           </a>
         </div>
       </div>

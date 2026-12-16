@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Don't just adopt AI. ADAPT it."
 slug: "dont-just-adopt-ai-adapt-it"
 date: "2026-05-23"
@@ -8,8 +8,8 @@ tags: ["adapt-framework", "ai-strategy", "founders", "small-business", "virtual-
 excerpt: "Most founders I talk to have four AI subscriptions sitting in browser tabs they haven't opened in three weeks. They aren't lazy or slow. They adopted AI when they should have ADAPTed it. Two words doing very different jobs."
 seoTitle: "Don't just adopt AI. ADAPT it. The framework for founders in 2026."
 metaDescription: "Most founders are adopting AI. Almost none are ADAPTing it. Here's the framework that separates the founders pulling ahead from the ones falling behind in 2026."
-heroImage: "/blog/dont-just-adopt-ai-adapt-it/hero.jpg"
-heroImageAlt: "The ADAPT framework, FIT IS THE WHOLE GAME, on cream paper with the five outcomes laid out below."
+heroImage: "/blog/stills/review.webp"
+heroImageAlt: "A hand marks up a printed plan with a pencil during a review."
 faq:
   - question: "What does ADAPT stand for?"
     answer: "Assess, Discover, Apply, Produce, Transform. A five-step diagnostic that figures out where AI actually fits in your specific business before you install anything. Most founders skip three of the five steps, which is why most AI installs don't stick."
@@ -35,6 +35,8 @@ Here's what's actually happening in May 2026. Big companies are using AI to cut 
 Meanwhile, the small businesses and founders who haven't figured out how to use AI for their specific work are absorbing all of it. Costs up. Revenue flat or down. Margin compressed. And the founder is still the one answering emails on Saturday morning.
 
 This is the squeeze. And it doesn't get better by hoping AI is a fad. It gets worse, fast, while you wait.
+
+![A person at a desk late at night with the computer and task lamp still on.](/director/assets/seen.webp "A good first question for a founder is which task kept you at this desk past dinner.")
 
 ## Three responses to the squeeze (only one wins)
 
@@ -64,6 +66,8 @@ ADAPT is a five-step diagnostic. Each letter does a specific job. Most founders 
 
 **T is Transform.** What does the business look like when the system runs without you? That's the test of whether you ADAPTed AI or just added it. If you still have to babysit the workflow every day, you didn't ADAPT it. You bought another full-time job for yourself.
 
+![A watch on a handwritten page beside a pen.](/blog/stills/script.webp "Time one real job from the first draft through the last correction. That gives you a baseline for the next run.")
+
 ## What ADAPT looks like in real numbers
 
 Here's an example. A founder running a 4-person interior design studio in Vancouver fills out The Edge form on my site. Her time eater is client proposals. Each proposal takes her 6 hours. Her stalled project is an online course teaching homeowners how to plan renovations themselves. She's been meaning to record it for two years.
@@ -81,6 +85,8 @@ We Produce: she runs the workflow for two weeks. Proposal time drops from 6 hour
 We Transform: with 18 hours back per month, she records the online course she'd been parking for two years. That course launches and starts generating its own revenue. The business isn't just running better. It's running a fundamentally different shape. She effectively just hired a Virtual Proposal Writer for the cost of a Claude subscription.
 
 That's ADAPT. None of it would have happened if she'd just adopted a proposal generator.
+
+![An editor works at a keyboard in front of a multitrack timeline.](/blog/stills/timeline.webp "In a studio, I’d ask how much time the editor gets back for the cut after the new workflow is in place.")
 
 ## The framework as the wedge
 
