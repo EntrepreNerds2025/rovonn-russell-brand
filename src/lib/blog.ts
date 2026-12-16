@@ -23,7 +23,8 @@ export type BlogCategory =
   | "Storytelling"
   | "Systems & Agents"
   | "Community/Culture"
-  | "ADAPT in Practice";
+  | "ADAPT in Practice"
+  | "Film & Production";
 
 export interface BlogFAQ {
   question: string;
@@ -59,6 +60,7 @@ export const ALL_CATEGORIES: BlogCategory[] = [
   "Systems & Agents",
   "Community/Culture",
   "ADAPT in Practice",
+  "Film & Production",
 ];
 
 const FRONTMATTER_REGEX = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/;

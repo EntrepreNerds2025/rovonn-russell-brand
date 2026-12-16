@@ -51,6 +51,7 @@ const BlogPost = () => {
   if (!post) return <NotFound />;
 
   const related = getRelatedPosts(post.slug, 3);
+  const filmPost = post.category === "Film & Production";
 
   return (
     <main>
@@ -93,27 +94,27 @@ const BlogPost = () => {
               Next Step
             </p>
             <h2 className="text-2xl md:text-3xl font-serif font-bold leading-tight mb-4">
-              If this resonated, two ways forward.
+              {filmPost ? "See the work behind the idea." : "If this resonated, two ways forward."}
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Pick the door that fits where you are right now.
+              {filmPost ? "Explore the films and Atlas, or bring a brief to the studio." : "Pick the door that fits where you are right now."}
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild>
-                <Link
-                  to="/resources/visibility-starter-kit"
-                  onClick={() => trackEvent("blog_cta_click", { kind: "kit", slug: post.slug })}
+                <a
+                  href={filmPost ? "/director/technology/" : "/resources/visibility-starter-kit"}
+                  onClick={() => trackEvent("blog_cta_click", { kind: filmPost ? "atlas" : "kit", slug: post.slug })}
                 >
-                  Get the Visibility Starter Kit <ArrowRight className="ml-2" size={16} />
-                </Link>
+                  {filmPost ? "Explore Atlas" : "Get the Visibility Starter Kit"} <ArrowRight className="ml-2" size={16} />
+                </a>
               </Button>
               <Button variant="outline" asChild>
-                <Link
-                  to="/work-with-me"
-                  onClick={() => trackEvent("blog_cta_click", { kind: "work_with_me", slug: post.slug })}
+                <a
+                  href={filmPost ? "/director/work/" : "/work-with-me"}
+                  onClick={() => trackEvent("blog_cta_click", { kind: filmPost ? "films" : "work_with_me", slug: post.slug })}
                 >
-                  Work with me
-                </Link>
+                  {filmPost ? "Watch the films" : "Work with me"}
+                </a>
               </Button>
             </div>
           </section>

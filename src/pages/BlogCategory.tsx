@@ -9,6 +9,7 @@ import CategoryNav from "@/components/blog/CategoryNav";
 import NotFound from "./NotFound";
 
 const CATEGORY_BLURBS: Record<string, string> = {
+  "Film & Production": "Creative decisions behind commercials, AI video sequences, performance and the edit.",
   "Building in Public":
     "The view from inside Impact Loop, Nerds Creative, and the personal brand. What's actually shipping, what's broken, what changed.",
   Storytelling:

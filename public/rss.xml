@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Rovonn Russell - Blog</title>
-    <link>https://rovonnrussell.com/blog</link>
-    <atom:link href="https://rovonnrussell.com/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Writing for founders, businesses, and impact-led leaders on storytelling, practical AI, and the ADAPT framework.</description>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 29 May 2026 04:40:18 GMT</lastBuildDate>
-
-  </channel>
-</rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Rovonn Russell - Blog</title><link>https://rovonnrussell.com/blog</link><atom:link href="https://rovonnrussell.com/rss.xml" rel="self" type="application/rss+xml"/><description>Commercial direction, AI video production, storytelling and creative systems.</description><language>en-us</language>
+    <item><title>Why Good Pocket holds on the dog</title><link>https://rovonnrussell.com/blog/why-good-pocket-holds-on-the-dog</link><guid isPermaLink="true">https://rovonnrussell.com/blog/why-good-pocket-holds-on-the-dog</guid><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><description>A dog walks into a chair and sits. The decision that makes Good Pocket work is how long we let that simple action play.</description><category>Film &amp; Production</category></item>
+    <item><title>What Atlas remembers between AI video shots</title><link>https://rovonnrussell.com/blog/what-atlas-remembers-between-ai-video-shots</link><guid isPermaLink="true">https://rovonnrussell.com/blog/what-atlas-remembers-between-ai-video-shots</guid><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><description>A strong AI-generated frame is a start. A commercial needs its product, character and intention to survive the cut. This is what I’m building Atlas to remember.</description><category>Film &amp; Production</category></item>
+    <item><title>How to brief an AI commercial before choosing a model</title><link>https://rovonnrussell.com/blog/how-to-brief-an-ai-commercial</link><guid isPermaLink="true">https://rovonnrussell.com/blog/how-to-brief-an-ai-commercial</guid><pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate><description>The most useful AI video brief starts with a commercial decision: what should viewers remember, and what action in the film will make them feel it?</description><category>Film &amp; Production</category></item>
+    <item><title>Don't just adopt AI. ADAPT it.</title><link>https://rovonnrussell.com/blog/dont-just-adopt-ai-adapt-it</link><guid isPermaLink="true">https://rovonnrussell.com/blog/dont-just-adopt-ai-adapt-it</guid><pubDate>Sat, 23 May 2026 00:00:00 GMT</pubDate><description>Most founders I talk to have four AI subscriptions sitting in browser tabs they haven't opened in three weeks. They aren't lazy or slow. They adopted AI when they should have ADAPTed it. Two words doing very different jobs.</description><category>ADAPT in Practice</category></item>
+</channel></rss>

@@ -10,6 +10,7 @@ interface NavLink {
 
 const navLinks: NavLink[] = [
   { label: "Start Here", href: "/start-here" },
+  { label: "Films & Atlas", href: "/director/", external: true },
   { label: "ADAPT", href: "/adapt" },
   { label: "Speaking", href: "/speaking" },
   { label: "Resources", href: "/resources" },
@@ -53,7 +54,7 @@ const Navbar = () => {
                 <a
                   key={link.href}
                   href={link.href}
-                  target="_blank"
+                  target={link.href.startsWith("/") ? undefined : "_blank"}
                   rel="noopener noreferrer"
                   className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors inline-flex items-center gap-1"
                 >
@@ -98,7 +99,7 @@ const Navbar = () => {
                 <a
                   key={link.href}
                   href={link.href}
-                  target="_blank"
+                  target={link.href.startsWith("/") ? undefined : "_blank"}
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
                   className="flex items-center justify-between py-3 border-b border-border/50 text-base font-medium text-foreground"

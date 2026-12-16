@@ -19,7 +19,7 @@ const HeroSection = () => (
         <span className="italic text-accent-highlight">storytelling and systems.</span>
       </h1>
       <p className="text-lg md:text-2xl text-muted-foreground max-w-3xl leading-relaxed font-serif italic">
-        Writing for founders, businesses, and impact-led leaders. Building in public, the craft of storytelling, practical AI, community work, and the ADAPT framework in motion.
+        Writing on commercial direction, AI video production, storytelling and the systems behind creative work.
       </p>
     </div>
   </section>
@@ -43,7 +43,7 @@ const Blog = () => {
     setSEO({
       title: "The Blog | Rovonn Russell",
       description:
-        "Writing for founders, businesses, and impact-led leaders on storytelling, practical AI, building in public, community work, and the ADAPT framework.",
+        "Writing on commercial direction, AI video production, storytelling and creative systems for marketers and founders.",
       path: "/blog",
     });
     trackEvent("blog_index_viewed");

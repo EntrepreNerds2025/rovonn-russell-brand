@@ -22,15 +22,15 @@ const HeroSection = () => (
   <section className="section-padding pt-32 md:pt-40 pb-20 md:pb-28 relative overflow-hidden">
     <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
       <div className="lg:col-span-7">
-        <p className="text-xs font-semibold tracking-[0.3em] uppercase text-accent-deep mb-6 animate-fade-in">Storyteller. Systems builder. For people whose work matters.</p>
+        <p className="text-xs font-semibold tracking-[0.3em] uppercase text-accent-deep mb-6 animate-fade-in">Creative director. Film maker. Builder of AI production systems.</p>
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold leading-[1.05] mb-7 animate-fade-up">
-          Don't just adopt AI. <span className="italic text-accent-highlight">ADAPT it.</span>
+          Make the film <span className="italic text-accent-highlight">mean something.</span>
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl mb-10 leading-relaxed animate-fade-up" style={{ animationDelay: "0.15s" }}>
-          I help founders and mission-driven teams tell the truth about their work, and build the AI systems that carry it. Hours back every week. A story people actually feel. The room to finally ship the work that's been waiting.
+          I direct commercials and brand films for marketers and founders. At Unbound Studios, I’m building Atlas to carry creative decisions from the first idea through generation and the final cut.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
-          <Button variant="hero" size="lg" asChild><Link to="/the-edge">Get Your Edge <ArrowRight className="ml-2" size={16} /></Link></Button>
+          <Button variant="hero" size="lg" asChild><a href="/director/">Watch the films <ArrowRight className="ml-2" size={16} /></a></Button>
           <Button variant="hero-outline" size="lg" asChild><Link to="/speaking">Speaking + workshops</Link></Button>
         </div>
         <p className="mt-6 text-sm text-muted-foreground animate-fade-up" style={{ animationDelay: "0.4s" }}>
@@ -211,12 +211,33 @@ const FinalCTA = () => (
   </section>
 );
 
+const DirectorFeature = () => (
+  <section className="bg-[#06101d] text-[#f8f7f2] py-16 md:py-24" aria-labelledby="director-feature-heading">
+    <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div className="relative overflow-hidden rounded-lg aspect-video bg-[#101d2c]">
+        <video className="w-full h-full object-cover" autoPlay muted playsInline loop preload="none" poster="/director/assets/good-pocket.webp" aria-label="Silent showreel of Unbound Studios films">
+          <source src="/director/assets/reel.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div>
+        <p className="text-xs font-semibold tracking-[0.25em] uppercase text-[#ffb651] mb-5">Film direction / AI production</p>
+        <h2 id="director-feature-heading" className="text-4xl md:text-6xl font-serif font-bold leading-tight mb-5">The work behind the frame.</h2>
+        <p className="text-base md:text-lg leading-relaxed text-[#d2d9df] max-w-xl mb-8">I direct films for marketing teams and build Atlas to carry creative decisions from the brief through generation and the edit. Explore the films, the technology and the production choices behind them.</p>
+        <div className="flex flex-wrap gap-3">
+          <a href="/director/" className="inline-flex min-h-12 items-center px-6 rounded-full bg-[#ffb651] text-[#06101d] font-bold hover:bg-[#ffcb80]">Explore the films</a>
+          <a href="/director/technology/" className="inline-flex min-h-12 items-center px-6 rounded-full border border-[#f8f7f288] text-[#f8f7f2] font-bold hover:bg-[#f8f7f222]">Inside Atlas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 const Index = () => {
   useEffect(() => {
     trackEvent("personal_brand_home_viewed");
     setSEO({
-      title: "Rovonn Russell | Storyteller who builds AI systems",
-      description: "I help founders and mission-driven teams tell the truth about their work, and build the AI systems that carry it. Story is the moat. AI is the engine. Don't just adopt AI. ADAPT it.",
+      title: "Rovonn Russell | Creative Director, Films and Atlas",
+      description: "Rovonn Russell directs commercials and brand films, builds Atlas for AI video production, and works with creative teams through consulting and speaking.",
       path: "/",
     });
     return resetSEO;
@@ -225,6 +246,7 @@ const Index = () => {
   return (
     <main>
       <HeroSection />
+      <DirectorFeature />
       <PositioningSection />
       <ThemesSection />
       <SpeakingSection />
