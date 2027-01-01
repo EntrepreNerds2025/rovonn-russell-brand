@@ -1,0 +1,74 @@
+---
+import { general, partnerships } from "../lib/contact"
+import Site from '../layouts/Site.astro'
+const page = {
+  "title": "Contact | Rovonn Russell",
+  "description": "Discuss a commercial, request a creative consultation, invite Rovonn to speak or plan a workshop.",
+  "image": "/assets/share-portrait.jpg",
+  "bodyClass": "",
+  "styles": [
+    "/contact/form.css"
+  ],
+  "scripts": [
+    "/contact/form.js"
+  ]
+}
+---
+<Site {...page}>
+<section class="wrap reach">
+
+<div class="reach-intro">
+    <p class="tag">Rovonn Russell &nbsp; / &nbsp; Toronto</p>
+
+<h1>Let’s <span>talk.</span></h1>
+    <p class="lead">Have a question, a project or an event in mind? Tell me a little about it.</p>
+
+<figure><img src="/assets/rovonn.webp" alt="Rovonn Russell" width="580" height="380"></figure>
+  </div>
+
+<div class="reach-form">
+
+<form id="enquiry" hidden method="post" action="/api/contact">
+
+<fieldset>
+        <legend>Send me a message</legend>
+
+<label for="kind">What can I help with?</label>
+        <select name="topic" id="kind">
+          <option value="general">General inquiry</option>
+          <option value="consulting">Creative consulting</option>
+          <option value="speaking">Speaking engagement</option>
+          <option value="workshop">Team workshop</option>
+          <option value="partnership">Brand partnership</option>
+          <option value="film">Video production</option>
+        </select>
+
+<div class="reach-row">
+          <div>
+<label for="sender">Name</label><input id="sender" name="name" required autocomplete="name" maxlength="100"></div>
+          <div>
+<label for="from">Email</label><input id="from" type="email" name="email" required autocomplete="email" maxlength="254"></div>
+        </div>
+
+<label for="question">Message</label>
+        <textarea id="question" name="message" rows="5" required maxlength="2500" aria-describedby="topicHint"></textarea>
+        <p class="reach-note" id="topicHint" aria-live="polite"></p>
+        <input type="text" name="website" autocomplete="off" tabindex="-1" hidden>
+
+<div id="protection" hidden>
+
+<label class="reply"><input type="checkbox" name="consent"> I agree that Rovonn can save my details and reply to this message.</label>
+
+<details><summary>How your information is used</summary><p>Your name, email and message are stored with Cloudflare until deleted. Cloudflare Turnstile checks for spam. Resend sends a copy to my inbox. This doesn’t sign you up for marketing. Email me to request deletion.</p></details>
+
+<div id="challenge"></div>
+        </div>
+        <button class="btn primary" type="submit" disabled>Checking availability…</button>
+      </fieldset>
+      <p class="reach-note" id="status" role="status"></p>
+      <button type="button" class="textlink" id="copyDraft" hidden>Copy message</button>
+    </form>
+    <p class="reach-direct">Prefer email? <a href={'mailto:' + general} id="directEmail" data-partnerships={partnerships}>{general}</a></p>
+  </div>
+</section>
+</Site>

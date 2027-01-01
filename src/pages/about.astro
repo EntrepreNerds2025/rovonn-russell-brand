@@ -1,0 +1,25 @@
+---
+import Site from '../layouts/Site.astro'
+const page = {
+  "title": "About | Rovonn Russell",
+  "description": "Meet Rovonn Russell, the Toronto-based creative director behind Unbound Studios and Atlas.",
+  "image": "/assets/share-portrait.jpg",
+  "bodyClass": ""
+}
+---
+<Site {...page}>
+<section class="wrap pagehead block about">
+<div class="aboutphoto"><img src="/assets/rovonn.webp" alt="A portrait of Rovonn Russell" fetchpriority="high" decoding="async"></div><div><p class="tag">Toronto, Canada</p>
+<h1>I’m Rovonn.</h1><p class="lead">I’m an AI Creative Director and the founder of <a class="textlink" href="https://unboundstudiosai.com/">Unbound Studios</a>. I direct films, advise marketing teams and teach the decisions behind the work.</p>
+<p>My favourite question in an edit is “What would we lose if we cut this?” On Good Pocket, I could have started with the greyhound sitting in the chair. It’s a beautiful frame. But you’d miss the one view that shows how the sweater fits as he moves.</p>
+<p>That’s the part of filmmaking I bring into AI production. Before we generate another take, I want to know exactly what the audience still needs to see.</p>
+<a class="textlink" href="/work/good-pocket/">See the shot in Good Pocket</a></div></section>
+
+<section class="stripe">
+<div class="wrap block split"><div><p class="tag">Why I built Atlas</p>
+<h2>A reference needs a job.</h2></div><div><p class="lead">When a team tells me they like a film, I ask them to pick one thing. Is it the light? The pace? Where the camera stops?</p><p>I built Atlas to make those choices visible. We can take the camera idea from one reference, the light from another and check each take against the same plan. That gives everyone a way to explain why a shot works.</p><a class="textlink" href="/#atlas">Try the Good Pocket breakdown</a></div></div></section>
+<section class="closing">
+<div class="wrap">
+<h2>Work with me.</h2>
+<div class="actions"><a class="btn primary" href="/contact/?type=consulting">Creative consulting</a><a class="btn outline" href="/speaking/">Speaking & workshops</a></div></div></section>
+</Site>

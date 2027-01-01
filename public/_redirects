@@ -11,3 +11,5 @@
 /adapt    /contact/?type=consulting    301
 /book    /contact/    301
 /bookings    /contact/    301
+/blogs    /blog/    301
+/built-with-adapt    /technology/    301

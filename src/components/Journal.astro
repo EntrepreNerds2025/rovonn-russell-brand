@@ -1,0 +1,24 @@
+---
+import Site from '../layouts/Site.astro'
+import Articles from './Articles.astro'
+import { categories, categoryPath, published } from '../lib/blog'
+interface Props { selected?: string }
+const {selected} = Astro.props
+const all = await published()
+const posts = selected ? all.filter(p => p.data.category === selected) : all
+const title = selected ? selected + ' articles' : 'AI video production and creative direction blog'
+const description = selected ? 'Articles on ' + selected + ' by Rovonn Russell.' :
+  'Behind the scenes of commercial direction, AI video production and creative systems with Toronto director Rovonn Russell.'
+---
+<Site title={title+' | Rovonn Russell'} description={description} bodyClass="journal" styles={['/journal.css']}>
+  <section class="wrap journal-head">
+    <p class="tag">The blog / Rovonn Russell</p>
+    {selected ? <h1>{selected}</h1> : <h1>Notes from<br/><span>the studio.</span></h1>}
+    <p class="lead">Commercial direction, AI video production and the decisions behind the work.</p>
+    <nav class="journal-filters" aria-label="Blog categories">
+      <a href="/blog/" aria-current={!selected ? 'page' : undefined}>All articles</a>
+      {categories(all).map(name => <a href={categoryPath(name)} aria-current={name === selected ? 'page' : undefined}>{name}</a>)}
+    </nav>
+  </section>
+  <section class="wrap" aria-label="Articles"><Articles posts={posts} eager /></section>
+</Site>

@@ -1,0 +1,29 @@
+---
+import Site from '../layouts/Site.astro'
+const page = {
+  "title": "Speaking & Workshops | Rovonn Russell",
+  "description": "Invite Rovonn for a 45-minute talk or a hands-on AI production workshop for marketers, founders and creative teams.",
+  "image": "/assets/share-portrait.jpg",
+  "bodyClass": ""
+}
+---
+<Site {...page}>
+<section class="wrap block pagehead speak"><div><p class="tag">For events and creative teams</p>
+<h1>Speaking &amp;<br>workshops</h1><p class="lead">I put two openings on screen and ask the room to pick one. The answers tell us whether the brief is clear enough to direct.</p>
+
+<div class="actions"><a class="btn primary" href="/contact/?type=speaking">Enquire about a date</a><button class="copy textlink" type="button"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="7.5" width="13" height="14" rx="2"/><path d="M15.5 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2"/></svg>Copy page link</button></div></div>
+
+<div class="demo" data-demo>
+<div class="demo-img"><img src="/assets/pocket.webp" alt="The greyhound walking towards the chair" fetchpriority="high" decoding="async"></div>
+<div class="switches"><button data-choice="walk" aria-pressed="true">Open on the walk</button><button data-choice="pose" aria-pressed="false">Open on the pose</button></div><p aria-live="polite">The brief is to show how the sweater fits. I’d lead with the walk so you can see the length of the knit.</p></div></section>
+
+<section class="stripe">
+<div class="wrap block sessions">
+<h2>What I teach</h2>
+<article><div><p class="tag">Talk / 45 minutes</p><h3>The Future of Creative Production <span>Building an AI-Enabled Marketing Team</span></h3></div><div><p>For conferences, leadership offsites and marketing teams deciding how to use AI on real campaigns.</p><p>We review a brief, compare two openings and check product accuracy and usage rights. Then we assign a person to approve the final cut.</p><p><strong>Takeaway</strong> A review checklist for deciding what to shoot, what to generate and who signs off.</p><a class="textlink" href="/contact/?type=speaking">Invite me to speak</a></div></article>
+<article><div><p class="tag">Workshop / Half or full day</p><h3>Direct your next campaign</h3></div><div><p>For agency teams and in-house creatives. Bring a brief your team is working on.</p><p>We choose the opening, mark the product details that have to stay exact and compare takes. We practise giving notes an editor can act on.</p><p><strong>Takeaway</strong> A shot plan and review process for your campaign, with a named decision maker at each step.</p><a class="textlink" href="/contact/?type=workshop">Plan a workshop</a></div></article></div></section>
+
+<section class="wrap block sharebio"><img src="/assets/rovonn.webp" alt="Rovonn Russell" loading="lazy" decoding="async"><div><p class="tag">For organizers</p>
+<h2>Speaker bio</h2><p id="bio">Rovonn Russell is a Toronto-based AI Creative Director and founder of Unbound Studios. He directs commercials and brand films, advises marketing teams on AI production and teaches creatives how to evaluate a shot against a brief.</p>
+<div class="actions"><button class="textlink" data-bio><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="7.5" width="13" height="14" rx="2"/><path d="M15.5 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2"/></svg>Copy bio</button><a class="textlink" href="/work/good-pocket/#method">See the Good Pocket lesson</a></div></div></section>
+</Site>

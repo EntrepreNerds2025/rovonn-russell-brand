@@ -1,14 +1,20 @@
 # Rovonn Russell
 
-The public film, consulting, speaking and Atlas website. Hosted through Lovable and connected to this GitHub repository.
+Astro 7 static site for films, consulting, speaking, Atlas and the illustrated blog. Source changes on this branch do not establish which version is live.
+
+Use Node 24 as pinned in .node-version. Run these commands at the repository root.
 
 ```sh
 npm ci
 npm run dev
-npm run build
+npm test
 npm run preview
 ```
 
-The homepage lives in `index.html`. Static pages and media live in `public/`. Published Markdown in `content/blog/` builds into a matching static blog, RSS feed and sitemap. See [the site guide](docs/DIRECTOR_SITE.md).
+The shared page layout is in src/layouts. Public pages are in src/pages and the approved media, CSS and browser scripts are in public. Build output goes to dist. The Pages contact handler and schema remain separate from the static build. The legacy Supabase source is retained for independent integrations.
 
-The build output is `dist/`. No API keys or paid generation requests are needed for the public experience. The existing Supabase backend source remains in the repository for recovery and independent integrations.
+- [Write and publish an article](docs/BLOG.md)
+- [Site and Atlas guide](docs/DIRECTOR_SITE.md)
+- [Cloudflare and contact setup](DEPLOYMENT.md)
+
+Use a fresh checkout for the first Astro build. Older local builds may have left generated pages under public. The new build never writes there. Keep the media in public/blog/stills.

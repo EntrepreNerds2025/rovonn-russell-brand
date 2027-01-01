@@ -1,0 +1,55 @@
+---
+import { render } from 'astro:content'
+import Site from '../../layouts/Site.astro'
+import Articles from '../../components/Articles.astro'
+import { categoryPath, formatted, minutes, published, type Post } from '../../lib/blog'
+import { dimensions } from '../../lib/figures.mjs'
+
+export async function getStaticPaths() {
+  return (await published()).map(post => ({ params: {slug:post.data.slug}, props: {post} }))
+}
+interface Props { post: Post }
+const {post} = Astro.props
+const p = post.data
+const {Content, headings} = await render(post)
+const sections = headings.filter(h => h.depth === 2)
+const title = (p.seoTitle ?? p.title).replace(/ \| Rovonn Russell$/, '') + ' | Rovonn Russell'
+const score = (entry: Post) => (entry.data.category === p.category ? 2 : 0) +
+  entry.data.tags.filter(t => p.tags.includes(t)).length
+const related = (await published()).filter(other => other.id !== post.id)
+  .sort((a,b) => score(b)-score(a)).slice(0,2)
+---
+<Site title={title} description={p.metaDescription ?? p.excerpt} image={p.heroImage}
+  bodyClass="journal" styles={['/journal.css']} article={p}>
+  <article class="journal-article wrap">
+    <header>
+      <a class="textlink" href="/blog/">← All articles</a>
+      <p class="tag"><a href={categoryPath(p.category)}>{p.category}</a></p>
+      <h1>{p.title}</h1>
+      <p class="article-meta">By <a rel="author" href="/about/">Rovonn Russell</a> · <time datetime={p.date}>{formatted(p.date)}</time> · {minutes(post)} min read
+        {p.updated && <> · Updated <time datetime={p.updated}>{formatted(p.updated)}</time></>}
+      </p>
+    </header>
+    <figure class="article-hero">
+      <img src={p.heroImage} alt={p.heroImageAlt} {...dimensions(p.heroImage)} fetchpriority="high" decoding="async" />
+    </figure>
+    {sections.length >= 3 && <details class="article-guide">
+      <summary>In this article</summary>
+      <ol>{sections.map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}</ol>
+    </details>}
+    <div class="article-body"><Content /></div>
+    {p.faq.length > 0 && <section class="article-faq">
+      <h2>Questions from the brief.</h2>
+      {p.faq.map(f => <details><summary>{f.question}</summary><p>{f.answer}</p></details>)}
+    </section>}
+    <section class="article-next">
+      <p class="tag">Take it further</p>
+      <h2>From idea<br/>to <span>picture.</span></h2>
+      <div class="actions">
+        <a class="btn primary" href="/technology/">Explore Atlas</a>
+        <a class="btn outline" href="/contact/?type=consulting">Discuss your project</a>
+      </div>
+    </section>
+    {related.length > 0 && <section aria-label="More articles"><Articles posts={related} related /></section>}
+  </article>
+</Site>

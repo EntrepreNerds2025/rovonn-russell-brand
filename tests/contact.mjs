@@ -18,7 +18,7 @@ const env={
     }}}
   }}
 }
-let count=0, mailFails=false
+let count=0, mailFails=false, expectedRecipient=env.CONTACT_TO
 const sample={id:crypto.randomUUID(),name:'Morgan',email:'person@example.test',message:'Test only',
   topic:'speaking',website:'',consent:true,token:'pass'}
 globalThis.fetch=async (url,opts)=>{
@@ -28,7 +28,7 @@ globalThis.fetch=async (url,opts)=>{
   }
   if(url!=='https://api.resend.com/emails') throw Error('Unrecognized endpoint')
   const data=JSON.parse(opts.body)
-  assert.deepEqual(data.to,[env.CONTACT_TO])
+  assert.deepEqual(data.to,[expectedRecipient])
   assert.equal(data.reply_to,sample.email)
   count++
   return mailFails?new Response(null,{status:503}):Response.json({id:'accepted'})
@@ -56,5 +56,16 @@ assert.equal(db.prepare("SELECT count(*) AS n FROM inquiries WHERE notification=
 assert.equal((await make({id:crypto.randomUUID()})).status,429)
 assert.equal(count,4)
 assert.equal((await make()).status,202)
+// A new sender exercises the optional partnership route without crossing the prior cap.
+mailFails=false
+sample.email='new@example.test'
+for (const [topic,ready] of [['partnership',false],['partnership',true],['general',true]]) {
+  env.PARTNERSHIPS_MAIL_READY=String(ready)
+  expectedRecipient=ready && topic==='partnership' ? 'partnerships@rovonnrussell.com' : env.CONTACT_TO
+  const id=crypto.randomUUID()
+  assert.equal((await make({id,topic})).status,202)
+  assert.equal(db.prepare('SELECT notification FROM inquiries WHERE id=?').get(id).notification,'accepted')
+}
+assert.equal(count,7)
 db.close()
-console.log('PASS configuration, origin, spam, validation, duplicate protection, rate limit, storage and email outage')
+console.log('PASS configuration, origin, spam, validation, duplicate protection, rate limit, storage, email outage and partnership routing')

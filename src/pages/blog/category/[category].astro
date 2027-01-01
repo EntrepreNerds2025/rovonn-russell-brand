@@ -1,0 +1,10 @@
+---
+import Journal from '../../../components/Journal.astro'
+import { categories, categoryPath, published } from '../../../lib/blog'
+export async function getStaticPaths() {
+  return categories(await published()).map(name => ({
+    params: { category: categoryPath(name).split('/')[3] }, props: { selected: name }
+  }))
+}
+---
+<Journal selected={Astro.props.selected} />

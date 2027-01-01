@@ -5,7 +5,8 @@
   const status = document.querySelector('#status')
   const protection = document.querySelector('#protection')
   const copyButton = document.querySelector('#copyDraft')
-  const destination = document.querySelector('#directEmail').href
+  const directEmail = document.querySelector('#directEmail')
+  const general = directEmail.textContent
   const hints = {
     general: 'A few sentences are plenty.',
     consulting: 'What are you working on, and where would you like a second opinion?',
@@ -17,6 +18,9 @@
   const type = new URLSearchParams(location.search).get('type')
   if (Object.hasOwn(hints, type)) topic.value = type
   function hint() {
+    const address = topic.value === 'partnership' ? directEmail.dataset.partnerships || general : general
+    directEmail.textContent = address
+    directEmail.href = 'mailto:' + address
     document.querySelector('#topicHint').textContent = hints[topic.value]
   }
   topic.addEventListener('change', hint)
@@ -92,7 +96,7 @@
       }
     }
     if (mode === 'email') {
-      const link = destination + '?subject=' + encodeURIComponent('Rovonn Russell | '+topic.selectedOptions[0].textContent) +
+      const link = directEmail.href + '?subject=' + encodeURIComponent('Rovonn Russell | '+topic.selectedOptions[0].textContent) +
         '&body=' + encodeURIComponent(draft())
       if (link.length > 1900) {
         status.textContent = 'This draft is long. Copy your message, then use the email address below.'

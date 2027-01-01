@@ -1,10 +1,10 @@
 # The public personal website
 
-The new film and Atlas website is the primary site at the root of this repository. Lovable serves its Vite build. The former React homepage, navigation and offer pages have been removed. Git history retains them for recovery. Supabase functions are retained as backend source, but the public site does not call the former booking, diagnostic or download interfaces.
+The new film and Atlas website is the primary site at the root of this repository. This branch generates static pages with Astro 7. Verify the active host independently. The former React homepage, navigation and offer pages have been removed. Git history retains them for recovery. Supabase functions are retained as backend source, but the public site does not call the former booking, diagnostic or download interfaces.
 
-The homepage is `index.html`. The remaining static pages, CSS, browser scripts and assets are in `public/`. All internal links use root URLs. Old `/director/` pages redirect to their corresponding new URLs. The old offer routes redirect to consulting, contact, work or the blog.
+The homepage is `src/pages/index.astro`. Other routes live under src/pages. CSS, browser scripts, legacy redirects and assets live in public. All internal links use root URLs. Old `/director/` pages redirect to their corresponding new URLs. The old offer routes redirect to consulting, contact, work or the blog.
 
-Run `npm run dev` or `npm run build`. The build generates the blog pages from published Markdown in `content/blog/`, then RSS and the Vite output. Blog pages use the same shell as the homepage. They have captions, lazy loaded stills, related articles, FAQs and article metadata. The sitemap is generated with the pages.
+Run `npm run dev` or `npm run build`. The build generates the blog pages from published Markdown in `content/blog/`, then RSS and the static dist output. See [the publishing guide](BLOG.md). Blog pages use the same shell as the homepage. They have captions, lazy loaded stills, related articles, FAQs and article metadata. The sitemap is generated with the pages.
 
 The Technology page begins with the 276-reference public Atlas catalogue. The browser filters the catalogue and loads permitted Vimeo players. Hover previews are disabled for reduced motion, touch and data saving. Publisher pages remain available for source-only references and playback failures. No generation service or paid analysis is called.
 

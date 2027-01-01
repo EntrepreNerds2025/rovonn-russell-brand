@@ -9,15 +9,15 @@ for(const room of document.querySelectorAll('.acting-room')){
  const source=$('source').src,filmBase=source.slice(0,source.lastIndexOf('/')+1),poster=$('video').poster,assetBase=poster.slice(0,poster.lastIndexOf('/')+1);
  let key='hush',cancelCue=()=>{}; const cues=new Map();
  window.addEventListener('pagehide',()=>{cues.forEach(url=>URL.revokeObjectURL(url));cues.clear()});
- function select(k){cancelCue();v.pause();key=k;const d=films[k];v.src=filmBase+k+'.mp4';v.poster=assetBase+d.image+'.webp';v.playbackRate=1;v.setAttribute('aria-label',d.title+', silent performance study');$('.acting-speed').setAttribute('aria-pressed','false');tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.acting===k)));for(const [name,value] of Object.entries(d).filter(([name])=>['title','note','objective','physical','check'].includes(name))){const field=$('.acting-'+name);if(field)field.textContent=value}$('.acting-error').hidden=true;$('.acting-clock').textContent='00:00 / 24 fps'}
+ function select(k){cancelCue();v.pause();key=k;const d=films[k];v.src=filmBase+k+'.mp4';v.poster=assetBase+d.image+'.webp';v.defaultPlaybackRate=1;v.playbackRate=1;v.setAttribute('aria-label',d.title+', silent performance study');$('.acting-speed').setAttribute('aria-pressed','false');tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.acting===k)));for(const [name,value] of Object.entries(d).filter(([name])=>['title','note','objective','physical','check'].includes(name))){const field=$('.acting-'+name);if(field)field.textContent=value}$('.acting-error').hidden=true;$('.acting-clock').textContent='00:00 / 24 fps'}
  tabs.forEach(b=>b.onclick=()=>select(b.dataset.acting));
  $('.acting-replay').onclick=()=>{v.currentTime=0;v.play().catch(()=>v.focus())};
- $('.acting-speed').onclick=()=>{v.playbackRate=v.playbackRate===.5?1:.5;$('.acting-speed').setAttribute('aria-pressed',String(v.playbackRate===.5));v.play().catch(()=>v.focus())};
+ $('.acting-speed').onclick=()=>{const rate=$('.acting-speed').getAttribute('aria-pressed')==='true'?1:.5;v.defaultPlaybackRate=rate;v.playbackRate=rate;$('.acting-speed').setAttribute('aria-pressed',String(rate===.5));v.play().catch(()=>v.focus())};
  $('.acting-cue').onclick=async()=>{
   cancelCue();v.pause();const chosen=key,button=$('.acting-cue'),controller=new AbortController();
   let active=true;
   const clean=()=>{active=false;controller.abort();v.removeEventListener('loadeddata',seek);button.removeAttribute('aria-busy');button.textContent='Pause on the cue';cancelCue=()=>{}};
-  const seek=()=>{if(active&&key===chosen){v.pause();v.currentTime=Math.min((films[chosen].cue+.5)/24,Math.max(0,v.duration-.05));clean()}};
+  const seek=()=>{if(active&&key===chosen){v.pause();const rate=$('.acting-speed').getAttribute('aria-pressed')==='true'?.5:1;v.defaultPlaybackRate=rate;v.playbackRate=rate;v.currentTime=Math.min((films[chosen].cue+.5)/24,Math.max(0,v.duration-.05));clean()}};
   cancelCue=clean;button.setAttribute('aria-busy','true');button.textContent='Loading cue…';
   try{
     // A complete local clip makes frame inspection work on hosts without byte ranges.
