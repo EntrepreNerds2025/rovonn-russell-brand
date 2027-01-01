@@ -10,7 +10,7 @@ The Technology page begins with the 276-reference public Atlas catalogue. The br
 
 The Rehearsal Room uses silent, existing studio excerpts from Hush, Seen Eyewear and Good Pocket. Its performance notes distinguish human performances from the stylized animal character. The controls select a study, replay, halve playback speed and pause at a frame cue. A study illustrates directing decisions. It does not establish a tested model recommendation or grant rights to third-party films.
 
-The consulting contact page prepares an email to info@rovonnrussell.com. The visitor sends it from their email application. Film projects continue through Unbound Studios. This migration does not enable a backend form or automatic booking.
+The personal contact form starts on General inquiry. Existing topic links preselect an editable choice. On Lovable the visitor opens a draft and sends it in their own email app. Direct submission uses a separately configured Cloudflare Pages Function, Turnstile, D1 and Resend. See DEPLOYMENT.md. There is no redirect to the Unbound contact form.
 
 The prior `rovonnpersonalbrand` prototype is a separate repository. This Lovable-connected repository is the public source of truth.
 
