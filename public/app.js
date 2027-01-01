@@ -64,23 +64,3 @@ choose('[data-demo]','choice',{
  walk:['pocket','The greyhound in profile','The brief is to show how the sweater fits. I’d lead with the walk so you can see the length of the knit.'],
  pose:['good-pocket','A greyhound holding a formal pose in the chair','The portrait lands the joke sooner. If the brief is about the fit, I’d ask the room what they remember first. The dog or the sweater?']
 })
-const kind = $('#enquiry #kind')
-if (kind) {
- const hints = {
-  consulting:'Bring a brief, a difficult cut or a production question.',
-  film:'Tell us about your product, audience and launch.',
-  speaking:'Include your event date, location and audience.',
-  workshop:'Tell me about your team and the skill you want to practise.',
-  partnership:'Describe your brand and what you want to make together.'
- }
- const url = new URL(location.href)
- const type = url.searchParams.get('type')
- if (Object.hasOwn(hints, type)) kind.value = type
- function describeTopic() {
-  $('#topicHint').textContent = hints[kind.value]
-  url.searchParams.set('type', kind.value)
-  history.replaceState(null, '', url.pathname + url.search + url.hash)
- }
- kind.addEventListener('change', describeTopic)
- describeTopic()
-}
