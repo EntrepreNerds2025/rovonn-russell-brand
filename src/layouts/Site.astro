@@ -1,0 +1,82 @@
+---
+import Chrome from '../components/Chrome.astro'
+import { dimensions } from '../lib/figures.mjs'
+import type { Post } from '../lib/blog'
+interface Props {
+  title: string
+  description: string
+  image?: string
+  bodyClass?: string
+  styles?: string[]
+  scripts?: string[]
+  article?: Post['data']
+  noindex?: boolean
+}
+const {title, description, image = '/assets/share-portrait.jpg', bodyClass, styles = [], scripts = [], article} = Astro.props
+const preview = process.env.CF_PAGES === '1' && (process.env.CF_PAGES_BRANCH !== 'main' || process.env.ENABLE_INDEXING !== 'true')
+const noindex = Astro.props.noindex || preview
+const absolute = (path:string) => new URL(path, Astro.site).href
+const path = Astro.url.pathname
+const url = absolute(path)
+const cover = absolute(image)
+const size = dimensions(image)
+const author = {
+  '@type':'Person', '@id': absolute('/about/#rovonn'), name:'Rovonn Russell',
+  url:absolute('/about/'), jobTitle:'AI Creative Director', image:absolute('/assets/rovonn.webp'),
+  sameAs:['https://www.linkedin.com/in/rovonnrussell','https://www.youtube.com/@rovonnrussell',
+    'https://www.tiktok.com/@rovonn.russell','https://x.com/rovonn_russell']
+}
+const graph = [
+  author,
+  { '@type': 'WebSite', '@id': absolute('/#website'), url: absolute('/'), name: author.name, author: {'@id': author['@id']} },
+  { '@type': path === '/about/' ? 'ProfilePage' : path === '/blog/' ? 'Blog' : 'WebPage',
+    '@id':url, name:title, description, url, inLanguage:'en-CA', isPartOf: {'@id': absolute('/#website')},
+    mainEntity: path === '/about/' ? {'@id': author['@id']} : undefined },
+  ...(article ? [
+    { '@type':'BlogPosting', '@id':url+'#article', headline:article.title, author,
+      datePublished:article.date, dateModified:article.updated ?? article.date, image:cover,
+      mainEntityOfPage:url, url, description, articleSection:article.category, inLanguage:'en-CA' },
+    { '@type':'BreadcrumbList',itemListElement: [
+      { '@type':'ListItem',position:1,name:'Home',item:absolute('/') },
+      { '@type':'ListItem',position:2,name:'Blog',item:absolute('/blog/') },
+      { '@type':'ListItem',position:3,name:article.title,item:url }
+    ]}
+  ] : [])
+]
+---
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#06101d" />
+  <meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+  {!Astro.props.noindex && <link rel="canonical" href={url} />}
+  <link rel="alternate" type="application/rss+xml" title="Rovonn Russell | Blog" href={absolute('/rss.xml')} />
+  <meta property="og:site_name" content="Rovonn Russell" />
+  <meta property="og:type" content={article ? 'article' : 'website'} />
+  <meta property="og:url" content={url} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={cover} />
+  <meta property="og:image:width" content={String(size.width)} />
+  <meta property="og:image:height" content={String(size.height)} />
+  {article && <meta property="og:image:alt" content={article.heroImageAlt} />}
+  {article && <meta property="article:published_time" content={article.date} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  {!Astro.props.noindex && <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')} />}
+  <link rel="preload" href="/assets/anton.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="/assets/manrope.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="stylesheet" href="/style.css" />
+  {styles.map(href => <link rel="stylesheet" href={href} />)}
+  <script is:inline defer src="/app.js"></script>
+  <script is:inline defer src="/routes.js"></script>
+  {scripts.map(src => <script is:inline defer src={src}></script>)}
+</head>
+<body class={bodyClass}>
+  <Chrome><slot /></Chrome>
+</body>
+</html>

@@ -77,11 +77,13 @@ export async function onRequest({ request, env }) {
 
   // Delivery is independent of storage. Pending rows remain available to the owner.
   try {
+    const recipient = topic === 'partnership' && env.PARTNERSHIPS_MAIL_READY === 'true'
+      ? 'partnerships@rovonnrussell.com' : env.CONTACT_TO
     const sent = await fetch('https://api.resend.com/emails', {
       method: 'POST', redirect: 'error', signal: AbortSignal.timeout(6500),
       headers: { Authorization: 'Bearer '+env.RESEND_API_KEY, 'Content-Type': 'application/json',
         'Idempotency-Key': 'rr-inquiry-'+id },
-      body: JSON.stringify({ from: env.CONTACT_FROM, to: [env.CONTACT_TO], reply_to: address,
+      body: JSON.stringify({ from: env.CONTACT_FROM, to: [recipient], reply_to: address,
         subject: 'Rovonn Russell | '+topics.get(topic), text: [name, address, topics.get(topic), '', message].join('\n') })
     })
     if (sent.ok && (await sent.json()).id) {
